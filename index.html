@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer Proposal Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">F</div>
+            <div>
+                <h2>FreelanceHub</h2>
+                <small>Proposal Tracker</small>
+            </div>
+        </div>
+
+        <p class="menu-heading">MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="active">▦ Dashboard</a>
+            <a href="#opportunities">▤ Opportunities</a>
+            <a href="#proposals">▣ Proposals</a>
+            <a href="#reminders">◷ Reminders</a>
+            <a href="#clients">♙ Clients</a>
+            <a href="#analytics">▥ Analytics</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-box">
+                <h4>Need help?</h4>
+                <p>Keep your freelance work organized and stay on track.</p>
+                <a href="#about">Learn more →</a>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">SP</div>
+                <div>
+                    <h4>Sneha Pal</h4>
+                    <small>Student Account</small>
+                </div>
+                <span>⌄</span>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome">Welcome back, Sneha!</p>
+                <h1>Dashboard</h1>
+                <p class="subheading">Here's what's happening with your proposals.</p>
+            </div>
+
+            <div class="top-actions">
+                <div class="date">▣ November 2026</div>
+                <div class="notification">♧</div>
+            </div>
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Total Opportunities</span>
+                    <span class="stat-icon blue">▤</span>
+                </div>
+                <h2>24</h2>
+                <p class="positive">+4 this month</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Proposals Sent</span>
+                    <span class="stat-icon purple">✉</span>
+                </div>
+                <h2>16</h2>
+                <p class="positive">+3 this month</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Accepted Projects</span>
+                    <span class="stat-icon green">✓</span>
+                </div>
+                <h2>08</h2>
+                <p class="positive">Good progress</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-top">
+                    <span>Estimated Value</span>
+                    <span class="stat-icon orange">₹</span>
+                </div>
+                <h2>₹45,000</h2>
+                <p class="positive">Total project value</p>
+            </div>
+
+        </section>
+
+
+        <!-- Opportunities -->
+        <section class="section" id="opportunities">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Opportunities</h2>
+                    <p>Manage your freelance projects in one place.</p>
+                </div>
+
+                <a href="#add-project" class="primary-btn">+ Add Opportunity</a>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>PROJECT NAME</th>
+                            <th>CLIENT</th>
+                            <th>DEADLINE</th>
+                            <th>VALUE</th>
+                            <th>STATUS</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Website Design</strong>
+                                <small>Web Development</small>
+                            </td>
+                            <td>Alex Morgan</td>
+                            <td>30 Nov 2026</td>
+                            <td>₹8,000</td>
+                            <td><span class="status accepted">Accepted</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Logo Design</strong>
+                                <small>Graphic Design</small>
+                            </td>
+                            <td>Olivia Smith</td>
+                            <td>02 Dec 2026</td>
+                            <td>₹3,500</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Portfolio Website</strong>
+                                <small>Web Development</small>
+                            </td>
+                            <td>Daniel Brown</td>
+                            <td>05 Dec 2026</td>
+                            <td>₹6,000</td>
+                            <td><span class="status sent">Sent</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Social Media Design</strong>
+                                <small>Graphic Design</small>
+                            </td>
+                            <td>Emma Wilson</td>
+                            <td>08 Dec 2026</td>
+                            <td>₹2,500</td>
+                            <td><span class="status rejected">Rejected</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <strong>Landing Page</strong>
+                                <small>Frontend Development</small>
+                            </td>
+                            <td>Ryan Cooper</td>
+                            <td>12 Dec 2026</td>
+                            <td>₹5,000</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- Bottom Grid -->
+        <section class="bottom-grid">
+
+            <!-- Reminders -->
+            <div class="panel" id="reminders">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Upcoming Reminders</h2>
+                        <p>Don't miss your important deadlines.</p>
+                    </div>
+                    <a href="#reminders">View all</a>
+                </div>
+
+                <div class="reminder-item">
+                    <div class="reminder-date">
+                        <strong>29</strong>
+                        <small>NOV</small>
+                    </div>
+                    <div class="reminder-info">
+                        <h4>Follow up with Alex</h4>
+                        <p>Website Design Proposal</p>
+                    </div>
+                    <span class="dot blue-dot"></span>
+                </div>
+
+                <div class="reminder-item">
+                    <div class="reminder-date">
+                        <strong>02</strong>
+                        <small>DEC</small>
+                    </div>
+                    <div class="reminder-info">
+                        <h4>Submit Logo Design</h4>
+                        <p>Olivia Smith</p>
+                    </div>
+                    <span class="dot orange-dot"></span>
+                </div>
+
+                <div class="reminder-item">
+                    <div class="reminder-date">
+                        <strong>05</strong>
+                        <small>DEC</small>
+                    </div>
+                    <div class="reminder-info">
+                        <h4>Check proposal status</h4>
+                        <p>Portfolio Website</p>
+                    </div>
+                    <span class="dot green-dot"></span>
+                </div>
+
+            </div>
+
+
+            <!-- Analytics -->
+            <div class="panel" id="analytics">
+
+                <div class="panel-heading">
+                    <div>
+                        <h2>Proposal Overview</h2>
+                        <p>Current proposal performance.</p>
+                    </div>
+                </div>
+
+                <div class="analytics-content">
+
+                    <div class="chart">
+                        <div class="chart-bar bar1">
+                            <span>8</span>
+                        </div>
+                        <div class="chart-bar bar2">
+                            <span>5</span>
+                        </div>
+                        <div class="chart-bar bar3">
+                            <span>3</span>
+                        </div>
+                        <div class="chart-bar bar4">
+                            <span>4</span>
+                        </div>
+                    </div>
+
+                    <div class="chart-labels">
+                        <span>Accepted</span>
+                        <span>Pending</span>
+                        <span>Rejected</span>
+                        <span>Draft</span>
+                    </div>
+
+                </div>
+
+                <div class="analytics-footer">
+                    <span>Total proposals</span>
+                    <strong>20</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Client Details -->
+        <section class="section" id="clients">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Client Information</h2>
+                    <p>Your recently added clients.</p>
+                </div>
+                <a href="#clients" class="secondary-btn">View Clients</a>
+            </div>
+
+            <div class="client-list">
+
+                <div class="client">
+                    <div class="client-avatar one">AM</div>
+                    <div>
+                        <h4>Alex Morgan</h4>
+                        <small>Website Design</small>
+                    </div>
+                    <span>Active</span>
+                </div>
+
+                <div class="client">
+                    <div class="client-avatar two">OS</div>
+                    <div>
+                        <h4>Olivia Smith</h4>
+                        <small>Logo Design</small>
+                    </div>
+                    <span>Active</span>
+                </div>
+
+                <div class="client">
+                    <div class="client-avatar three">DB</div>
+                    <div>
+                        <h4>Daniel Brown</h4>
+                        <small>Portfolio Website</small>
+                    </div>
+                    <span>Active</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Notes -->
+        <section class="section" id="about">
+            <div class="section-heading">
+                <div>
+                    <h2>Quick Notes</h2>
+                    <p>Things to remember for your projects.</p>
+                </div>
+            </div>
+
+            <div class="notes-box">
+                <p>• Check pending proposals regularly.</p>
+                <p>• Contact clients before the deadline.</p>
+                <p>• Keep project details and payment information updated.</p>
+            </div>
+        </section>
+
+
+        <footer>
+            <p>FreelanceHub © 2026 | Student Project</p>
+            <p>Made with HTML & CSS</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
